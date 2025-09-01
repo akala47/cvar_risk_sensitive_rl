@@ -385,6 +385,5 @@ def evaluate_policy(alpha: float = 0.25, episodes: int = 200, model_path: str = 
           f"mean={returns.mean():.4f}, min={returns.min():.4f}, max={returns.max():.4f}")
 
 if __name__ == "__main__":
-    # Train, then evaluate:
-    # train(seed=0)
-    # evaluate_policy(alpha=0.25, episodes=300)
+    train(seed=0)
+    evaluate_policy(alpha=0.25, episodes=300)
